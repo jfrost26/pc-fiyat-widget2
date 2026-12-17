@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:11:12.478Z",
+  "updated_at": "2026-12-17T22:23:32.080Z",
   "products": {
     "cpu_amd_ryzen_7_7800x3d": [
-      {
-        "price": 15702.8,
-        "store": "inventus",
-        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
-        "first_seen_at": "2026-03-28T02:44:56.913Z",
-        "last_seen_at": "2026-03-30T03:01:41.771Z"
-      },
       {
         "price": 15557.23,
         "store": "inventus",
@@ -1401,6 +1394,13 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
         "first_seen_at": "2026-12-17T05:22:41.907Z",
         "last_seen_at": "2026-12-17T12:45:45.975Z"
+      },
+      {
+        "price": 16732.34,
+        "store": "inventus",
+        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
+        "first_seen_at": "2026-12-17T21:58:40.091Z",
+        "last_seen_at": "2026-12-17T21:58:40.091Z"
       }
     ],
     "mb_gigabyte_x870_gaming_x_wifi7": [
@@ -2634,7 +2634,7 @@
         "store": "gamemar",
         "url": "https://www.gamemar.com/gigabyte-x870-gaming-x-wifi7-g10-4xddr5-3xm2-dp-hdmi-type-c-wi-fi-7e-bluetooth-54-am5-gaming-anakart-pmu17866",
         "first_seen_at": "2026-12-08T01:45:18.893Z",
-        "last_seen_at": "2026-12-17T12:48:17.642Z"
+        "last_seen_at": "2026-12-17T22:01:11.775Z"
       }
     ],
     "ram_kingston_beast_expo_32gb_6000_cl30": [
@@ -3289,7 +3289,7 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-256bit-pcie-5.0-ekran-karti",
         "first_seen_at": "2026-05-16T08:29:49.619Z",
-        "last_seen_at": "2026-12-17T12:56:20.113Z"
+        "last_seen_at": "2026-12-17T22:09:14.605Z"
       }
     ],
     "ssd_samsung_990_evo_plus_2tb": [
@@ -4691,7 +4691,7 @@
         "store": "guvenliticaret",
         "url": "https://www.guvenliticaret.net/urun/samsung-990-evo-plus-2tb-7250-6300mb-s-pcie-4-0-nvme-ssd-mz-v9s2t0bw",
         "first_seen_at": "2026-12-17T13:05:59.530Z",
-        "last_seen_at": "2026-12-17T13:05:59.530Z"
+        "last_seen_at": "2026-12-17T22:18:43.864Z"
       }
     ],
     "psu_fsp_vita_850gm_850w": [
@@ -6093,7 +6093,7 @@
         "store": "aykom",
         "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
         "first_seen_at": "2026-12-17T13:08:35.659Z",
-        "last_seen_at": "2026-12-17T13:08:35.659Z"
+        "last_seen_at": "2026-12-17T22:20:54.409Z"
       }
     ],
     "case_lian_li_lancool_iii_4fan_white": [
@@ -7495,7 +7495,7 @@
         "store": "guvenliticaret",
         "url": "https://www.guvenliticaret.net/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
         "first_seen_at": "2026-12-17T13:11:11.547Z",
-        "last_seen_at": "2026-12-17T13:11:11.547Z"
+        "last_seen_at": "2026-12-17T22:23:31.148Z"
       }
     ],
     "gpu_asus_prime_rtx_5070_ti_o16g": [
@@ -8897,7 +8897,7 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/asus-geforce-prime-rtx5070ti-o16g-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6164",
         "first_seen_at": "2026-12-17T13:01:00.705Z",
-        "last_seen_at": "2026-12-17T13:01:00.705Z"
+        "last_seen_at": "2026-12-17T22:13:56.424Z"
       }
     ],
     "gpu_msi_rtx_5070_ti_shadow_3x_oc": [
@@ -10299,7 +10299,7 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
         "first_seen_at": "2026-12-17T13:03:41.308Z",
-        "last_seen_at": "2026-12-17T13:03:41.308Z"
+        "last_seen_at": "2026-12-17T22:16:36.321Z"
       }
     ]
   }
