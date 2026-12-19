@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:43:59.292Z",
+  "updated_at": "2026-12-19T16:47:53.365Z",
   "products": [
     {
       "id": "cpu_amd_ryzen_7_7800x3d",
@@ -187,16 +187,17 @@
       "name": "FSP VITA GM 850GM 850W 80+ Gold (PCIe 5.x)",
       "ref_url": "https://www.akakce.com/power-supply/en-ucuz-fsp-vita-gm-gen5-1-850-w-fiyati,792425188.html",
       "best": {
-        "price": 8805.01,
-        "store": "aykom",
-        "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
+        "price": 9069.48,
+        "store": "ucuzsepet",
+        "url": "https://www.ucuzsepet.com/urun/fsp-vita-850w-vita-850gm-850w-80gold-psu-7145030",
         "currency": "TRY"
       },
       "offers": [
         {
           "store": "aykom",
           "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
-          "price": 8805.01
+          "price": null,
+          "error": "ERROR: page.evaluate: Execution context was destroyed, most likely because of a navigation (debug: docs/debug/psu_fsp_vita_850gm_850w_aykom_error.png)"
         },
         {
           "store": "muyubi",
@@ -226,7 +227,8 @@
         {
           "store": "aykom",
           "url": "https://www.aykom.com.tr/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
-          "price": 13255.32
+          "price": null,
+          "error": "ERROR: page.evaluate: Execution context was destroyed, most likely because of a navigation (debug: docs/debug/case_lian_li_lancool_iii_4fan_white_aykom_error.png)"
         },
         {
           "store": "guvenliticaret",
