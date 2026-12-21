@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:20:27.341Z",
+  "updated_at": "2026-12-21T15:09:43.646Z",
   "products": {
     "cpu_amd_ryzen_7_7800x3d": [
       {
@@ -1400,7 +1400,7 @@
         "store": "inventus",
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
         "first_seen_at": "2026-12-21T04:56:44.954Z",
-        "last_seen_at": "2026-12-21T04:56:44.954Z"
+        "last_seen_at": "2026-12-21T14:46:01.086Z"
       }
     ],
     "mb_gigabyte_x870_gaming_x_wifi7": [
@@ -2656,6 +2656,13 @@
         "url": "https://www.gamemar.com/gigabyte-x870-gaming-x-wifi7-g10-4xddr5-3xm2-dp-hdmi-type-c-wi-fi-7e-bluetooth-54-am5-gaming-anakart-pmu17866",
         "first_seen_at": "2026-12-21T04:58:58.687Z",
         "last_seen_at": "2026-12-21T04:58:58.687Z"
+      },
+      {
+        "price": 16124.77,
+        "store": "gamemar",
+        "url": "https://www.gamemar.com/gigabyte-x870-gaming-x-wifi7-g10-4xddr5-3xm2-dp-hdmi-type-c-wi-fi-7e-bluetooth-54-am5-gaming-anakart-pmu17866",
+        "first_seen_at": "2026-12-21T14:48:12.908Z",
+        "last_seen_at": "2026-12-21T14:48:12.908Z"
       }
     ],
     "ram_kingston_beast_expo_32gb_6000_cl30": [
@@ -3310,7 +3317,7 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-256bit-pcie-5.0-ekran-karti",
         "first_seen_at": "2026-05-16T08:29:49.619Z",
-        "last_seen_at": "2026-12-21T05:06:42.916Z"
+        "last_seen_at": "2026-12-21T14:55:57.986Z"
       }
     ],
     "ssd_samsung_990_evo_plus_2tb": [
@@ -4712,17 +4719,10 @@
         "store": "guvenliticaret",
         "url": "https://www.guvenliticaret.net/urun/samsung-990-evo-plus-2tb-7250-6300mb-s-pcie-4-0-nvme-ssd-mz-v9s2t0bw",
         "first_seen_at": "2026-12-19T12:07:01.439Z",
-        "last_seen_at": "2026-12-21T05:16:09.317Z"
+        "last_seen_at": "2026-12-21T15:05:26.106Z"
       }
     ],
     "psu_fsp_vita_850gm_850w": [
-      {
-        "price": 7409.8,
-        "store": "aykom",
-        "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
-        "first_seen_at": "2026-04-16T14:31:12.483Z",
-        "last_seen_at": "2026-04-17T08:28:31.507Z"
-      },
       {
         "price": 7413.14,
         "store": "aykom",
@@ -6115,6 +6115,13 @@
         "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
         "first_seen_at": "2026-12-20T04:51:48.880Z",
         "last_seen_at": "2026-12-21T05:18:19.675Z"
+      },
+      {
+        "price": 8825,
+        "store": "aykom",
+        "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
+        "first_seen_at": "2026-12-21T15:07:35.825Z",
+        "last_seen_at": "2026-12-21T15:07:35.825Z"
       }
     ],
     "case_lian_li_lancool_iii_4fan_white": [
@@ -7516,7 +7523,7 @@
         "store": "guvenliticaret",
         "url": "https://www.guvenliticaret.net/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
         "first_seen_at": "2026-12-19T12:11:23.490Z",
-        "last_seen_at": "2026-12-21T05:20:26.418Z"
+        "last_seen_at": "2026-12-21T15:09:42.714Z"
       }
     ],
     "gpu_asus_prime_rtx_5070_ti_o16g": [
@@ -8918,17 +8925,10 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/asus-geforce-prime-rtx5070ti-o16g-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6164",
         "first_seen_at": "2026-12-18T22:09:02.382Z",
-        "last_seen_at": "2026-12-21T05:11:23.741Z"
+        "last_seen_at": "2026-12-21T15:00:38.658Z"
       }
     ],
     "gpu_msi_rtx_5070_ti_shadow_3x_oc": [
-      {
-        "price": 4350.83,
-        "store": "revertpro",
-        "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
-        "first_seen_at": "2026-03-07T13:25:10.101Z",
-        "last_seen_at": "2026-03-09T07:37:49.115Z"
-      },
       {
         "price": 4359.03,
         "store": "revertpro",
@@ -10321,6 +10321,13 @@
         "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
         "first_seen_at": "2026-12-20T21:40:35.699Z",
         "last_seen_at": "2026-12-21T05:14:02.564Z"
+      },
+      {
+        "price": 88942.56,
+        "store": "revertpro",
+        "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
+        "first_seen_at": "2026-12-21T15:03:19.247Z",
+        "last_seen_at": "2026-12-21T15:03:19.247Z"
       }
     ]
   }
