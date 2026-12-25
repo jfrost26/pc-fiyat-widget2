@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-25T13:53:12.631Z",
+  "updated_at": "2026-12-25T23:05:11.422Z",
   "products": {
     "cpu_amd_ryzen_7_7800x3d": [
-      {
-        "price": 16451.12,
-        "store": "inventus",
-        "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
-        "first_seen_at": "2026-04-07T02:56:30.466Z",
-        "last_seen_at": "2026-04-07T19:16:56.558Z"
-      },
       {
         "price": 16457.39,
         "store": "inventus",
@@ -1401,6 +1394,13 @@
         "url": "https://inventus.com.tr/mi_products/Product.aspx?PID=15328",
         "first_seen_at": "2026-12-24T22:41:23.292Z",
         "last_seen_at": "2026-12-25T13:27:32.426Z"
+      },
+      {
+        "price": 19694.48,
+        "store": "aykom",
+        "url": "https://www.aykom.com.tr/urun/amd-ryzen-7-7800x3d-4-20-ghz-96mb-am5-tray-islemci-120w",
+        "first_seen_at": "2026-12-25T22:41:11.467Z",
+        "last_seen_at": "2026-12-25T22:41:11.467Z"
       }
     ],
     "mb_gigabyte_x870_gaming_x_wifi7": [
@@ -2669,7 +2669,7 @@
         "store": "gamemar",
         "url": "https://www.gamemar.com/gigabyte-x870-gaming-x-wifi7-g10-4xddr5-3xm2-dp-hdmi-type-c-wi-fi-7e-bluetooth-54-am5-gaming-anakart-pmu17866",
         "first_seen_at": "2026-12-24T22:43:36.361Z",
-        "last_seen_at": "2026-12-25T13:29:44.241Z"
+        "last_seen_at": "2026-12-25T22:43:24.976Z"
       }
     ],
     "ram_kingston_beast_expo_32gb_6000_cl30": [
@@ -3324,17 +3324,10 @@
         "store": "revertpro",
         "url": "https://www.revertpro.com/inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-256bit-pcie-5.0-ekran-karti",
         "first_seen_at": "2026-05-16T08:29:49.619Z",
-        "last_seen_at": "2026-12-25T13:37:28.801Z"
+        "last_seen_at": "2026-12-25T22:51:10.918Z"
       }
     ],
     "ssd_samsung_990_evo_plus_2tb": [
-      {
-        "price": 28045.73,
-        "store": "guvenliticaret",
-        "url": "https://www.guvenliticaret.net/urun/samsung-990-evo-plus-2tb-7250-6300mb-s-pcie-4-0-nvme-ssd-mz-v9s2t0bw",
-        "first_seen_at": "2026-05-14T14:59:50.404Z",
-        "last_seen_at": "2026-05-17T04:30:09.608Z"
-      },
       {
         "price": 28058.06,
         "store": "guvenliticaret",
@@ -4727,6 +4720,13 @@
         "url": "https://www.guvenliticaret.net/urun/samsung-990-evo-plus-2tb-7250-6300mb-s-pcie-4-0-nvme-ssd-mz-v9s2t0bw",
         "first_seen_at": "2026-12-25T13:46:55.067Z",
         "last_seen_at": "2026-12-25T13:46:55.067Z"
+      },
+      {
+        "price": 22926.72,
+        "store": "guvenliticaret",
+        "url": "https://www.guvenliticaret.net/urun/samsung-990-evo-plus-2tb-7250-6300mb-s-pcie-4-0-nvme-ssd-mz-v9s2t0bw",
+        "first_seen_at": "2026-12-25T23:00:52.585Z",
+        "last_seen_at": "2026-12-25T23:00:52.585Z"
       }
     ],
     "psu_fsp_vita_850gm_850w": [
@@ -6128,17 +6128,10 @@
         "store": "aykom",
         "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
         "first_seen_at": "2026-12-25T13:51:04.965Z",
-        "last_seen_at": "2026-12-25T13:51:04.965Z"
+        "last_seen_at": "2026-12-25T23:03:03.014Z"
       }
     ],
     "case_lian_li_lancool_iii_4fan_white": [
-      {
-        "price": 10737.09,
-        "store": "guvenliticaret",
-        "url": "https://www.guvenliticaret.net/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
-        "first_seen_at": "2026-05-14T15:04:08.896Z",
-        "last_seen_at": "2026-05-17T04:34:46.194Z"
-      },
       {
         "price": 10741.81,
         "store": "guvenliticaret",
@@ -7531,16 +7524,16 @@
         "url": "https://www.guvenliticaret.net/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
         "first_seen_at": "2026-12-25T13:53:11.696Z",
         "last_seen_at": "2026-12-25T13:53:11.696Z"
+      },
+      {
+        "price": 12330.69,
+        "store": "guvenliticaret",
+        "url": "https://www.guvenliticaret.net/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
+        "first_seen_at": "2026-12-25T23:05:10.497Z",
+        "last_seen_at": "2026-12-25T23:05:10.497Z"
       }
     ],
     "gpu_asus_prime_rtx_5070_ti_o16g": [
-      {
-        "price": 53027.71,
-        "store": "revertpro",
-        "url": "https://www.revertpro.com/asus-geforce-prime-rtx5070ti-o16g-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6164",
-        "first_seen_at": "2026-03-16T13:48:03.321Z",
-        "last_seen_at": "2026-03-16T13:48:03.321Z"
-      },
       {
         "price": 53020.39,
         "store": "revertpro",
@@ -8933,16 +8926,16 @@
         "url": "https://www.revertpro.com/asus-geforce-prime-rtx5070ti-o16g-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6164",
         "first_seen_at": "2026-12-24T22:56:02.137Z",
         "last_seen_at": "2026-12-25T13:42:09.161Z"
+      },
+      {
+        "price": 7148.43,
+        "store": "revertpro",
+        "url": "https://www.revertpro.com/asus-geforce-prime-rtx5070ti-o16g-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6164",
+        "first_seen_at": "2026-12-25T22:55:51.716Z",
+        "last_seen_at": "2026-12-25T22:55:51.716Z"
       }
     ],
     "gpu_msi_rtx_5070_ti_shadow_3x_oc": [
-      {
-        "price": 4359.2,
-        "store": "revertpro",
-        "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
-        "first_seen_at": "2026-03-11T13:45:32.783Z",
-        "last_seen_at": "2026-03-12T07:32:19.331Z"
-      },
       {
         "price": 4362.12,
         "store": "revertpro",
@@ -10335,6 +10328,13 @@
         "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
         "first_seen_at": "2026-12-24T22:58:43.681Z",
         "last_seen_at": "2026-12-25T13:44:48.184Z"
+      },
+      {
+        "price": 89200.74,
+        "store": "revertpro",
+        "url": "https://www.revertpro.com/msi-geforce-rtx5070ti-16g-shadow-3x-oc-16gb-gddr7-256bit-1xhdmi-3xdp-ekran-karti-6245",
+        "first_seen_at": "2026-12-25T22:58:30.369Z",
+        "last_seen_at": "2026-12-25T22:58:30.369Z"
       }
     ]
   }
