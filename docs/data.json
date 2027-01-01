@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:03:11.068Z",
+  "updated_at": "2027-01-01T19:38:15.770Z",
   "products": [
     {
       "id": "cpu_amd_ryzen_7_7800x3d",
@@ -94,8 +94,7 @@
         {
           "store": "pazarama",
           "url": "https://www.pazarama.com/inno3d-x3-geforce-rtx-5070-ti-oc-16gb-gddr7-256bit-hdmidp-ekran-karti-p-8886307700247",
-          "price": null,
-          "error": "BLOCKED (debug: docs/debug/gpu_inno3d_rtx_5070_ti_x3_oc_16gb_pazarama_blocked.png)"
+          "price": 48080.68
         }
       ],
       "error": null
@@ -152,7 +151,7 @@
         {
           "store": "pazarama",
           "url": "https://www.pazarama.com/msi-vga-geforce-rtx-5070-ti-16g-shadow-3x-oc-p-4711377317184",
-          "price": 121279
+          "price": 121894.7
         }
       ],
       "error": null
@@ -186,7 +185,7 @@
       "name": "FSP VITA GM 850GM 850W 80+ Gold (PCIe 5.x)",
       "ref_url": "https://www.akakce.com/power-supply/en-ucuz-fsp-vita-gm-gen5-1-850-w-fiyati,792425188.html",
       "best": {
-        "price": 8790.51,
+        "price": 8542.02,
         "store": "aykom",
         "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
         "currency": "TRY"
@@ -195,7 +194,7 @@
         {
           "store": "aykom",
           "url": "https://www.aykom.com.tr/urun/fsp-vita-gm-850w-80-gold-power-supply-vita-850gm",
-          "price": 8790.51
+          "price": 8542.02
         },
         {
           "store": "muyubi",
@@ -225,7 +224,7 @@
         {
           "store": "aykom",
           "url": "https://www.aykom.com.tr/urun/lian-li-lancool-iii-4x-fan-mid-tower-beyaz-atx-kasa-g99-lan3rw-00",
-          "price": 13232.36
+          "price": 12983.87
         },
         {
           "store": "guvenliticaret",
